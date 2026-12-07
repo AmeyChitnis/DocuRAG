@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f8fb">
+  <title>DocuRAG · Documentation workspace</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span>DocuRAG</div>
+    <div class="top-status"><span></span>Local workspace</div>
+  </header>
+  <div class="workspace">
+    <aside class="sidebar" aria-label="Index controls">
+      <div class="side-inner">
+        <h2>Documentation index</h2>
+        <form id="index-form">
+          <label for="url">Public docs URL</label>
+          <input id="url" type="url" maxlength="2048" placeholder="https://example.com/docs/" required>
+          <div class="limit-row">
+            <label for="limit">Page limit</label>
+            <input id="limit" type="number" min="1" max="40" value="15" required>
+          </div>
+          <button id="index-button" class="primary index-button" type="submit"><span aria-hidden="true">＋</span> Build index</button>
+        </form>
+        <div class="progress-box" id="progress-box" aria-live="polite" hidden>
+          <p id="job-message"></p>
+          <progress id="progress" max="15" value="0"></progress>
+          <small id="job-count"></small>
+          <small id="job-current"></small>
+        </div>
+        <button id="sample-button" class="text-button" type="button">Restore Python sample</button>
+        <div class="sidebar-divider"></div>
+        <h3>Active index</h3>
+        <div class="index-summary">
+          <div class="index-title"><span class="doc-icon" aria-hidden="true">≡</span><strong id="index-host">Loading index…</strong></div>
+          <a id="index-path" class="index-path" target="_blank" rel="noreferrer"></a>
+          <div class="index-metrics">
+            <div><b id="page-count">–</b><span>Pages</span></div>
+            <div><b id="passage-count">–</b><span>Passages</span></div>
+          </div>
+          <p class="index-kind"><span></span><span id="index-kind">Checking local index</span></p>
+        </div>
+      </div>
+    </aside>
+    <main>
+      <div class="content">
+        <section class="intro" aria-labelledby="main-heading">
+          <span class="intro-icon" aria-hidden="true">✦</span>
+          <h1 id="main-heading">Ask your documentation</h1>
+          <p>Search your indexed docs in plain language and follow citations to the source.</p>
+        </section>
+        <section class="ask-card" aria-label="Ask a question">
+          <form id="ask-form">
+            <label class="visually-hidden" for="question">Your question</label>
+            <textarea id="question" maxlength="500" rows="3" placeholder="Ask a question about the indexed docs…" required></textarea>
+            <div class="ask-toolbar">
+              <div class="mode-control"><span aria-hidden="true">⇄</span><label class="visually-hidden" for="mode">Search mode</label>
+                <select id="mode"><option value="hybrid">Hybrid search</option><option value="vector">Vector search</option><option value="keyword">Keyword search</option></select>
+              </div>
+              <button class="primary ask-button" id="ask-button" type="submit">Ask question <span aria-hidden="true">↗</span></button>
+            </div>
+          </form>
+        </section>
+        <div class="examples" id="examples" hidden>
+          <span>Try asking</span>
+          <button type="button" data-question="What is the difference between list.append() and list.extend()?">append() vs. extend() <span aria-hidden="true">↗</span></button>
+          <button type="button" data-question="Is the stop value included in range()?">How range() works <span aria-hidden="true">↗</span></button>
+          <button type="button" data-question="How do I handle a ValueError with try and except?">Handling exceptions <span aria-hidden="true">↗</span></button>
+        </div>
+        <p id="ask-status" class="ask-status" role="status"></p>
+        <section id="result" class="result" aria-label="Answer and sources" hidden>
+          <div class="result-header"><h2>Answer</h2><span id="answer-mode"></span></div>
+          <div id="answer"></div>
+          <p id="answer-notice" class="notice" hidden></p>
+          <div id="sources" class="sources"></div>
+        </section>
+        <div class="workspace-note" id="workspace-note"><span aria-hidden="true">◎</span><p>Index and search run locally.</p></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
