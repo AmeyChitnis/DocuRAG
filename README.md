@@ -1,5 +1,5 @@
-![CI](https://github.com/AmeyChitnis/DocuRAG/actions/workflows/ci.yml/badge.svg)
 # DocuRAG
+![CI](https://github.com/AmeyChitnis/DocuRAG/actions/workflows/ci.yml/badge.svg)
 
 DocuRAG is a single-user proof of concept for asking questions about public technical documentation. Give it a docs URL and it builds a searchable local index from linked pages. Each answer links back to the passages that support it.
 
@@ -13,7 +13,7 @@ Install [Python 3.14 or later](https://www.python.org/downloads/). Open a termin
 python app.py
 ```
 
-Open [DocuRAG on localhost](http://127.0.0.1:8000). All runtime and test dependencies ship with Python. The first launch loads five bundled summaries from four Python tutorial pages and works offline.
+Open [DocuRAG on localhost](http://127.0.0.1:8000). The app itself needs no third-party packages. The first launch loads five bundled summaries from four Python tutorial pages and works offline.
 
 1. Click **append() vs. extend()** under **Try asking**. Open the numbered citation to jump to the official documentation or expand the source row to inspect the indexed text.
 2. Click **Build index** with the prefilled [Python tutorial URL](https://docs.python.org/3.14/tutorial/) and the default 15-page limit. Watch the number of pages checked and indexed. The completed crawl replaces the active index. The previous index stays searchable while the crawl runs and remains active if the crawl fails.
