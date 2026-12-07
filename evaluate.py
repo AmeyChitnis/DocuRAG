@@ -1,8 +1,8 @@
 """Evaluate retrieval, citation content, and abstention against the Python tutorial."""
 
 import argparse
-from pathlib import Path
 import tempfile
+from pathlib import Path
 
 from crawler import SAMPLE_URL, crawl
 from search import Index, answer_question, sample_passages

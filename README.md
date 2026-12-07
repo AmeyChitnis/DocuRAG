@@ -1,3 +1,4 @@
+![CI](https://github.com/AmeyChitnis/DocuRAG/actions/workflows/ci.yml/badge.svg)
 # DocuRAG
 
 DocuRAG is a single-user proof of concept for asking questions about public technical documentation. Give it a docs URL and it builds a searchable local index from linked pages. Each answer links back to the passages that support it.
