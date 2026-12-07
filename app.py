@@ -1,15 +1,15 @@
 """Run the single-user DocuRAG demo on a loopback interface."""
 
 import argparse
-from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 import logging
 import os
-from pathlib import Path
 import threading
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
 
-from crawler import CrawlError, SAMPLE_URL, canonical, crawl
-from search import Index, MODES, answer_question, sample_passages
+from crawler import SAMPLE_URL, CrawlError, canonical, crawl
+from search import MODES, Index, answer_question, sample_passages
 
 ROOT = Path(__file__).resolve().parent
 ASSETS = {

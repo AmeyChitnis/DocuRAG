@@ -1,14 +1,14 @@
 import gzip
-from io import BytesIO
 import json
-from pathlib import Path
 import socket
 import tempfile
 import unittest
+from io import BytesIO
+from pathlib import Path
 from unittest.mock import Mock, patch
 
 from app import Workspace
-from crawler import CrawlError, Passage, SAMPLE_URL, canonical, crawl, parse_page, public_addresses, read_body
+from crawler import SAMPLE_URL, CrawlError, Passage, canonical, crawl, parse_page, public_addresses, read_body
 from search import Index, answer_question, generated_answer, sample_passages
 
 

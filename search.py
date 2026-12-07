@@ -1,18 +1,18 @@
 """SQLite passage storage, local vector search, and cited answers."""
 
-from collections import Counter
-from contextlib import closing
-from datetime import datetime, timezone
 import json
 import math
 import os
-from pathlib import Path
 import re
 import sqlite3
+from collections import Counter
+from contextlib import closing
+from datetime import datetime, timezone
+from pathlib import Path
 from urllib.error import URLError
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-from crawler import Passage, SAMPLE_URL
+from crawler import SAMPLE_URL, Passage
 
 TOKEN = re.compile(r"[^\W_]+", re.UNICODE)
 ENDPOINT = re.compile(r"\b(?:end point|stop value)\b")

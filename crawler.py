@@ -1,17 +1,17 @@
 """Bounded, same-origin documentation discovery and HTML extraction."""
 
-from collections import deque
-from dataclasses import dataclass
-from html.parser import HTMLParser
-from http.client import HTTPConnection, HTTPException, HTTPSConnection
 import ipaddress
 import posixpath
 import re
 import socket
 import time
+import zlib
+from collections import deque
+from dataclasses import dataclass
+from html.parser import HTMLParser
+from http.client import HTTPConnection, HTTPException, HTTPSConnection
 from urllib.parse import quote, unquote, urljoin, urlsplit, urlunsplit
 from urllib.robotparser import RobotFileParser
-import zlib
 
 AGENT = "DocuRAG"
 SAMPLE_URL = "https://docs.python.org/3.14/tutorial/"
