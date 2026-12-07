@@ -37,13 +37,161 @@ With a model configured, DocuRAG sends each question and up to four retrieved pa
 
 ## Tests and evaluation
 
+### Unit tests
+
+Run the automated test suite:
+
 ```powershell
 python -m unittest discover -s tests -v
-python evaluate.py
-python evaluate.py --live
 ```
 
-The first two commands run offline. The evaluation checks five questions across all three retrieval modes for matching citations, expected answer text, and abstention. The live option builds a temporary index from the current Python tutorial. It needs web access and its results can change as the docs evolve. Both runs leave your active index alone.
+Alternatively, run the tests using pytest:
+
+```powershell
+pytest -q
+```
+
+The 22 unit tests cover web crawling, content extraction, index persistence, retrieval, citation validation, abstention and evaluation metrics.
+
+### Evaluation dataset
+
+DocuRAG uses a frozen corpus of the [Python 3.14 tutorial](https://docs.python.org/3.14/tutorial/) and a dataset of 100 golden questions to evaluate retrieval performance and abstention behaviour.
+
+| Question category | Description | Count |
+|---|---|---:|
+| Factual | Direct questions about documented information | 44 |
+| Paraphrased | Questions expressed differently from the source text | 19 |
+| German | German-language questions against English documentation | 12 |
+| Unanswerable | Questions not sufficiently supported by the corpus | 25 |
+| **Total** | | **100** |
+
+Each answerable question specifies expected source pages (`gold`) and answer keywords (`must_contain`). Unanswerable questions test whether the system abstains when insufficient evidence is available.
+
+The frozen corpus and evaluation questions are stored in:
+
+- `eval/corpus.jsonl`
+- `eval/questions.jsonl`
+
+### Evaluation metrics
+
+All three retrieval modes — keyword (BM25), vector (TF-IDF with cosine similarity) and hybrid — are evaluated using the following metrics:
+
+| Metric | Description |
+|---|---|
+| Hit@4 | Whether at least one relevant passage appears in the top four results |
+| MRR | Mean Reciprocal Rank of the first relevant result |
+| Precision@4 | Proportion of relevant results among the top four retrieval slots |
+| nDCG@4 | Ranking quality, accounting for the positions of relevant results |
+| Answer contains | Whether the answer includes the expected keywords |
+| False refusal rate | Proportion of answerable questions incorrectly refused |
+| Correct refusal rate | Proportion of unanswerable questions correctly refused |
+
+### Running the evaluation
+
+Run the evaluation across all three retrieval modes:
+
+```powershell
+python evaluate.py
+```
+
+Save evaluation results as a baseline:
+
+```powershell
+python evaluate.py --save eval/baseline.json
+```
+
+Compare current performance against the saved baseline:
+
+```powershell
+python evaluate.py --check eval/baseline.json
+```
+
+The evaluation runs offline against a frozen corpus, allowing reproducible comparisons between retrieval implementations without changes to the live documentation affecting the results.
+
+### Continuous integration
+
+The GitHub Actions workflow runs automated unit tests and compares evaluation results against the committed baseline.
+
+Performance regressions beyond the configured tolerance cause the evaluation step to fail, helping prevent changes that degrade retrieval quality or abstention performance.
+
+## Results
+
+### Stage 1 — Sparse retrieval baseline
+
+The initial evaluation establishes a quantitative reference for subsequent improvements to retrieval, ranking and abstention.
+
+- **Corpus:** Python 3.14 tutorial
+- **Corpus size:** 293 text chunks
+- **Evaluation dataset:** 100 golden questions
+- **Answerable questions:** 75
+- **Unanswerable questions:** 25
+
+#### Overall performance
+
+| Metric | Keyword | Vector | Hybrid |
+|---|---:|---:|---:|
+| Hit@4 ↑ | **0.520** | 0.507 | **0.520** |
+| MRR ↑ | **0.493** | 0.487 | **0.493** |
+| Precision@4 ↑ | **0.197** | 0.190 | 0.193 |
+| nDCG@4 ↑ | **0.251** | 0.244 | 0.248 |
+| Answer contains ↑ | 0.240 | 0.240 | 0.240 |
+| False refusal rate ↓ | 0.560 | 0.560 | 0.560 |
+| Correct refusal rate ↑ | 1.000 | 1.000 | 1.000 |
+
+↑ Higher is better.  
+↓ Lower is better.
+
+#### Hit@4 by question category
+
+| Question category | Keyword | Vector | Hybrid |
+|---|---:|---:|---:|
+| Factual | **0.818** | 0.795 | **0.818** |
+| Paraphrased | 0.158 | 0.158 | 0.158 |
+| German | 0.000 | 0.000 | 0.000 |
+
+### Key findings
+
+- **Retrieval comparison:** Keyword and hybrid retrieval achieve the highest overall Hit@4 of 52.0%. Hybrid retrieval provides no observed improvement over keyword retrieval in the current implementation.
+- **Paraphrase sensitivity:** Factual questions achieve a substantially higher Hit@4 (81.8%) than paraphrased questions (15.8%), highlighting the limitations of term-based retrieval.
+- **Multilingual retrieval:** German-language questions achieve a Hit@4 of 0% across all three retrieval modes.
+- **Abstention:** All 25 unanswerable questions are correctly refused. However, 42 of the 75 answerable questions are also refused, resulting in a false refusal rate of 56.0%.
+
+### Regression testing
+
+The regression gate was tested by temporarily increasing the minimum term coverage threshold (`MIN_COVERAGE`) to 0.9.
+
+The following changes were observed in hybrid mode:
+
+| Metric | Baseline | Modified threshold |
+|---|---:|---:|
+| Hit@4 | 0.520 | 0.093 |
+| MRR | 0.493 | 0.087 |
+| Precision@4 | 0.193 | 0.023 |
+| nDCG@4 | 0.248 | 0.035 |
+| Answer contains | 0.240 | 0.027 |
+| False refusal rate | 0.560 | 0.960 |
+| Correct refusal rate | 1.000 | 1.000 |
+
+The evaluation detected 18 metric regressions across the three retrieval modes. Restoring the original threshold reproduced the baseline results.
+
+### Evaluation limitations
+
+- The evaluation dataset is limited to 100 questions from a single technical documentation corpus.
+- Page-level relevance does not necessarily establish passage-level relevance.
+- Answer keyword matching is a proxy for answer correctness and does not independently establish factual accuracy or groundedness.
+- Retrieval metrics are currently influenced by the evidence filter, rather than measuring raw retrieval quality independently of abstention.
+
+### Next steps
+
+The baseline results motivate further experiments with:
+
+- Dense semantic embeddings
+- Multilingual retrieval
+- Sparse and dense hybrid retrieval
+- Reranking
+- Improved evidence filtering and abstention
+- Independent retrieval and answer quality evaluation
+- Evaluation on additional documentation corpora
 
 ## Limits
 

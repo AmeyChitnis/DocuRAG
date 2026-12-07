@@ -19,3 +19,5 @@ jobs:
         run: ruff check .
       - name: Unit tests
         run: pytest -q
+      - name: Evaluation (fails if a metric drops)
+        run: python evaluate.py --check eval/baseline.json

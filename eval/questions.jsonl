@@ -1,0 +1,100 @@
+{"id": "q1", "question": "Which BBC comedy show inspired the name of the Python programming language?", "gold": ["appetite.html"], "must_contain": ["Monty Python"], "kind": "factual"}
+{"id": "q2", "question": "Which command-line option runs a Python module as a script?", "gold": ["interpreter.html"], "must_contain": ["-m"], "kind": "factual"}
+{"id": "q3", "question": "When Python is invoked without a script name or arguments, what is the value of sys.argv[0]?", "gold": ["interpreter.html"], "must_contain": ["empty string"], "kind": "factual"}
+{"id": "q4", "question": "What is the default encoding of Python source files?", "gold": ["interpreter.html"], "must_contain": ["UTF-8"], "kind": "factual"}
+{"id": "q5", "question": "Which operator computes the remainder of an integer division?", "gold": ["introduction.html"], "must_contain": ["%"], "kind": "factual"}
+{"id": "q6", "question": "What is the result of 2 ** 7?", "gold": ["introduction.html"], "must_contain": ["128"], "kind": "factual"}
+{"id": "q7", "question": "What exception is raised when you try to assign a new character to an existing string by index?", "gold": ["introduction.html"], "must_contain": ["TypeError"], "kind": "factual"}
+{"id": "q8", "question": "What does word[0:2] return when word is \"Python\"?", "gold": ["introduction.html"], "must_contain": ["Py"], "kind": "factual"}
+{"id": "q9", "question": "In the tutorial example, what list is produced by list(range(0, 10, 3))?", "gold": ["controlflow.html"], "must_contain": ["[0, 3, 6, 9]"], "kind": "factual"}
+{"id": "q10", "question": "Which keyword skips the rest of the current loop iteration?", "gold": ["controlflow.html"], "must_contain": ["continue"], "kind": "factual"}
+{"id": "q11", "question": "When does the else clause of a for loop execute?", "gold": ["controlflow.html"], "must_contain": ["break"], "kind": "factual"}
+{"id": "q12", "question": "In a match statement, what is the role of the pattern case _?", "gold": ["controlflow.html"], "must_contain": ["wildcard"], "kind": "factual"}
+{"id": "q13", "question": "What value does a function return if execution reaches the end without a return statement?", "gold": ["controlflow.html"], "must_contain": ["None"], "kind": "factual"}
+{"id": "q14", "question": "What type of parameter must appear before the slash (/) in a Python function signature?", "gold": ["controlflow.html"], "must_contain": ["positional-only"], "kind": "factual"}
+{"id": "q15", "question": "What type of parameter follows a standalone asterisk (*) in a function signature?", "gold": ["controlflow.html"], "must_contain": ["keyword-only"], "kind": "factual"}
+{"id": "q16", "question": "What is the syntactic limit on the body of a lambda function?", "gold": ["controlflow.html"], "must_contain": ["expression"], "kind": "factual"}
+{"id": "q17", "question": "Which exception does list.remove() raise when the requested value is absent?", "gold": ["datastructures.html"], "must_contain": ["ValueError"], "kind": "factual"}
+{"id": "q18", "question": "Which list method returns the number of occurrences of a value?", "gold": ["datastructures.html"], "must_contain": ["count"], "kind": "factual"}
+{"id": "q19", "question": "How do you create an empty set instead of an empty dictionary?", "gold": ["datastructures.html"], "must_contain": ["set()"], "kind": "factual"}
+{"id": "q20", "question": "What set operation does a & b perform?", "gold": ["datastructures.html"], "must_contain": ["intersection"], "kind": "factual"}
+{"id": "q21", "question": "What punctuation is required to make a one-element tuple?", "gold": ["datastructures.html"], "must_contain": ["comma"], "kind": "factual"}
+{"id": "q22", "question": "Which dictionary method retrieves both keys and values during iteration?", "gold": ["datastructures.html"], "must_contain": ["items"], "kind": "factual"}
+{"id": "q23", "question": "What value is assigned to __name__ when a module is executed directly as a script?", "gold": ["modules.html"], "must_contain": ["__main__"], "kind": "factual"}
+{"id": "q24", "question": "Which variable contains the directories searched when importing a module?", "gold": ["modules.html"], "must_contain": ["sys.path"], "kind": "factual"}
+{"id": "q25", "question": "What is the name of the directory where Python caches compiled modules?", "gold": ["modules.html"], "must_contain": ["__pycache__"], "kind": "factual"}
+{"id": "q26", "question": "Which function reloads a previously imported module in the same interpreter session?", "gold": ["modules.html"], "must_contain": ["importlib.reload"], "kind": "factual"}
+{"id": "q27", "question": "What format specifier in an f-string displays a floating-point number to three decimal places?", "gold": ["inputoutput.html"], "must_contain": [".3f"], "kind": "factual"}
+{"id": "q28", "question": "What does opening an existing file with mode \"w\" do to its previous contents?", "gold": ["inputoutput.html"], "must_contain": ["erase"], "kind": "factual"}
+{"id": "q29", "question": "Which function serializes a Python object directly to an open JSON file?", "gold": ["inputoutput.html"], "must_contain": ["json.dump"], "kind": "factual"}
+{"id": "q30", "question": "Which file method reports the current position in an open file?", "gold": ["inputoutput.html"], "must_contain": ["tell"], "kind": "factual"}
+{"id": "q31", "question": "Which exception is raised by division by zero?", "gold": ["errors.html"], "must_contain": ["ZeroDivisionError"], "kind": "factual"}
+{"id": "q32", "question": "What syntax disables automatic exception chaining when raising a replacement exception?", "gold": ["errors.html"], "must_contain": ["from None"], "kind": "factual"}
+{"id": "q33", "question": "Which built-in exception class wraps multiple exception instances so that they can be raised together?", "gold": ["errors.html"], "must_contain": ["ExceptionGroup"], "kind": "factual"}
+{"id": "q34", "question": "Which method attaches an explanatory string to an existing exception for display in a traceback?", "gold": ["errors.html"], "must_contain": ["add_note"], "kind": "factual"}
+{"id": "q35", "question": "Which special method is automatically invoked to initialize a newly created class instance?", "gold": ["classes.html"], "must_contain": ["__init__"], "kind": "factual"}
+{"id": "q36", "question": "Which exception must an iterator raise when no more elements are available?", "gold": ["classes.html"], "must_contain": ["StopIteration"], "kind": "factual"}
+{"id": "q37", "question": "Which standard library module searches for filenames matching wildcard patterns?", "gold": ["stdlib.html"], "must_contain": ["glob"], "kind": "factual"}
+{"id": "q38", "question": "Which standard library module measures the execution time of small code snippets?", "gold": ["stdlib.html"], "must_contain": ["timeit"], "kind": "factual"}
+{"id": "q39", "question": "Which method of string.Template preserves placeholders when replacement data is missing?", "gold": ["stdlib2.html"], "must_contain": ["safe_substitute"], "kind": "factual"}
+{"id": "q40", "question": "Which module implements heaps with the lowest-valued entry at index zero?", "gold": ["stdlib2.html"], "must_contain": ["heapq"], "kind": "factual"}
+{"id": "q41", "question": "Which pip subcommand outputs installed packages in a format suitable for requirements.txt?", "gold": ["venv.html"], "must_contain": ["freeze"], "kind": "factual"}
+{"id": "q42", "question": "Which command deactivates an active virtual environment?", "gold": ["venv.html"], "must_contain": ["deactivate"], "kind": "factual"}
+{"id": "q43", "question": "Which float method returns the exact stored value as a ratio of two integers?", "gold": ["floatingpoint.html"], "must_contain": ["as_integer_ratio"], "kind": "factual"}
+{"id": "q44", "question": "Which environment variable names a file of commands to execute at interactive Python startup?", "gold": ["appendix.html"], "must_contain": ["PYTHONSTARTUP"], "kind": "factual"}
+{"id": "q45", "question": "I pasted a Windows folder path into a string and parts of it turned into tabs. How can I keep the backslashes literal?", "gold": ["introduction.html"], "must_contain": ["raw string"], "kind": "paraphrase"}
+{"id": "q46", "question": "I want my print calls to keep writing on the same line instead of moving to the next one. Which argument should I change?", "gold": ["introduction.html"], "must_contain": ["end"], "kind": "paraphrase"}
+{"id": "q47", "question": "I found the item I was searching for and want to leave the nearest loop immediately. What should I use?", "gold": ["controlflow.html"], "must_contain": ["break"], "kind": "paraphrase"}
+{"id": "q48", "question": "I want to reserve a function body for later without Python complaining that it is empty. What can I put inside?", "gold": ["controlflow.html"], "must_contain": ["pass"], "kind": "paraphrase"}
+{"id": "q49", "question": "My function keeps remembering items from previous calls because I used an empty list as the default. How can I make a fresh list on each call?", "gold": ["controlflow.html"], "must_contain": ["None"], "kind": "paraphrase"}
+{"id": "q50", "question": "My two arguments are already in a list. How do I spread them into a range call that expects them separately, if the list is named args?", "gold": ["controlflow.html"], "must_contain": ["range(*args)"], "kind": "paraphrase"}
+{"id": "q51", "question": "Why is taking the first item out of a regular Python list inefficient when using it as a waiting line, and what alternative does the tutorial recommend?", "gold": ["datastructures.html"], "must_contain": ["shift", "deque"], "kind": "paraphrase"}
+{"id": "q52", "question": "How can I give each word in a sequence its position number while walking through the words, without maintaining my own counter?", "gold": ["datastructures.html"], "must_contain": ["enumerate"], "kind": "paraphrase"}
+{"id": "q53", "question": "My program stores phone numbers by name. How do I look up a possibly missing name without crashing?", "gold": ["datastructures.html"], "must_contain": ["get"], "kind": "paraphrase"}
+{"id": "q54", "question": "I have two lists, one of questions and another of answers. How do I walk through corresponding entries together?", "gold": ["datastructures.html"], "must_contain": ["zip"], "kind": "paraphrase"}
+{"id": "q55", "question": "If the first part of a Boolean AND is false, will Python bother running the remaining expression? What is this behavior called?", "gold": ["datastructures.html"], "must_contain": ["short-circuit"], "kind": "paraphrase"}
+{"id": "q56", "question": "I changed the names of some functions in a package and want to explicitly control which names a star import exposes. Which variable should the package define?", "gold": ["modules.html"], "must_contain": ["__all__"], "kind": "paraphrase"}
+{"id": "q57", "question": "I want a number displayed as 00012 rather than 12 by padding its string representation with zeros. What string method should I use?", "gold": ["inputoutput.html"], "must_contain": ["zfill"], "kind": "paraphrase"}
+{"id": "q58", "question": "I am downloading a JPEG and do not want Python to alter its bytes by converting line endings. Which kind of file mode should I use?", "gold": ["inputoutput.html"], "must_contain": ["binary"], "kind": "paraphrase"}
+{"id": "q59", "question": "I caught an exception to log it but want the very same exception to propagate. Which statement should I use without an argument?", "gold": ["errors.html"], "must_contain": ["raise"], "kind": "paraphrase"}
+{"id": "q60", "question": "I accidentally gave every Dog instance the same list of tricks. Where should I create the list so that each dog has its own?", "gold": ["classes.html"], "must_contain": ["__init__"], "kind": "paraphrase"}
+{"id": "q61", "question": "I want a function to produce values one at a time and remember its state between requests. Which keyword lets me do that?", "gold": ["classes.html"], "must_contain": ["yield"], "kind": "paraphrase"}
+{"id": "q62", "question": "I have runnable examples in my function documentation. Which library can execute them and check the shown results?", "gold": ["stdlib.html"], "must_contain": ["doctest"], "kind": "paraphrase"}
+{"id": "q63", "question": "Three additions of 0.1 do not compare equal to 0.3. Which math function can check whether they are close enough instead?", "gold": ["floatingpoint.html"], "must_contain": ["isclose"], "kind": "paraphrase"}
+{"id": "q64", "question": "Wie kann ich den interaktiven Python-Interpreter mit einem Python-Befehl beenden?", "gold": ["interpreter.html"], "must_contain": ["quit()"], "kind": "german"}
+{"id": "q65", "question": "Welcher Operator führt in Python eine Ganzzahldivision im Sinne der Abrundung durch?", "gold": ["introduction.html"], "must_contain": ["//"], "kind": "german"}
+{"id": "q66", "question": "Mit welchem Schlüsselwort prüfe ich nach einem if eine weitere Bedingung, ohne ein neues if zu verschachteln?", "gold": ["controlflow.html"], "must_contain": ["elif"], "kind": "german"}
+{"id": "q67", "question": "Wie heißt das Attribut einer Funktion, über das ich ihren Docstring abrufen kann?", "gold": ["controlflow.html"], "must_contain": ["__doc__"], "kind": "german"}
+{"id": "q68", "question": "Welche Methode entfernt das letzte Element einer Liste und gibt es zurück?", "gold": ["datastructures.html"], "must_contain": ["pop"], "kind": "german"}
+{"id": "q69", "question": "Wie kann ich alle Elemente einer Sequenz in sortierter Reihenfolge durchlaufen, ohne die ursprüngliche Sequenz zu verändern?", "gold": ["datastructures.html"], "must_contain": ["sorted"], "kind": "german"}
+{"id": "q70", "question": "Welche Datei dient normalerweise zur Initialisierung eines Python-Pakets, wenn es kein Namespace-Paket ist?", "gold": ["modules.html"], "must_contain": ["__init__.py"], "kind": "german"}
+{"id": "q71", "question": "Welche Funktion des json-Moduls liest ein Objekt aus einer geöffneten JSON-Datei?", "gold": ["inputoutput.html"], "must_contain": ["json.load"], "kind": "german"}
+{"id": "q72", "question": "Mit welchem Schlüsselwort kann ich einen Aufräumblock definieren, der auch bei einer nicht abgefangenen Exception ausgeführt wird?", "gold": ["errors.html"], "must_contain": ["finally"], "kind": "german"}
+{"id": "q73", "question": "Welche eingebaute Funktion ruft die nächste Position eines Iterators ab?", "gold": ["classes.html"], "must_contain": ["next"], "kind": "german"}
+{"id": "q74", "question": "Wie lautet der Befehl, um eine virtuelle Umgebung mit dem Namen tutorial-env anzulegen?", "gold": ["venv.html"], "must_contain": ["python -m venv tutorial-env"], "kind": "german"}
+{"id": "q75", "question": "Welchen Datentyp bietet das decimal-Modul für exakt darstellbare Dezimalzahlen, etwa bei Geldbeträgen?", "gold": ["stdlib2.html"], "must_contain": ["Decimal"], "kind": "german"}
+{"id": "q76", "question": "How do I declare development dependency groups in pyproject.toml and install them with pip --group?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q77", "question": "How can I configure Ruff to ignore the E501 lint rule for only one file?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q78", "question": "How do I use pytest fixtures with session scope?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q79", "question": "How do I configure a GitHub Actions matrix to test Python 3.12 and 3.14?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q80", "question": "How can I schedule two coroutines concurrently using asyncio.gather()?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q81", "question": "How do I set up an async database connection in Django?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q82", "question": "How do I define a POST endpoint with JSON body validation in FastAPI?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q83", "question": "How can I register a Flask blueprint with a URL prefix?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q84", "question": "How do I merge two pandas DataFrames on columns with different names?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q85", "question": "How do I fill missing values in a pandas DataFrame with the median of each group?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q86", "question": "How do I broadcast NumPy arrays of shapes (3, 1) and (1, 4)?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q87", "question": "How do I split a dataset into training and test sets with stratification in scikit-learn?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q88", "question": "How can I save and restore optimizer state in a PyTorch checkpoint?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q89", "question": "How do I calculate cosine similarity between two embedding vectors using sentence-transformers?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q90", "question": "How do I create a persistent Chroma vector database and add documents?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q91", "question": "How can I configure requests to retry HTTP 429 responses with exponential backoff?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q92", "question": "How do I set a connection pool size for PostgreSQL using SQLAlchemy?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q93", "question": "How do I migrate a database schema with Alembic without losing data?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q94", "question": "How do I create a custom Pydantic field validator?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q95", "question": "How do I use a dataclass default_factory to create a fresh list for each instance?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q96", "question": "How do I define a generic type variable bounded to a protocol for mypy?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q97", "question": "How do I configure a multi-stage Dockerfile for a Python application?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q98", "question": "How do I manage secrets with python-dotenv and an .env file?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q99", "question": "How do I package a Python command-line tool with a console_scripts entry point in pyproject.toml?", "gold": [], "must_contain": [], "kind": "unanswerable"}
+{"id": "q100", "question": "How do I use pathlib.Path.rglob() to recursively find files with a particular extension?", "gold": [], "must_contain": [], "kind": "unanswerable"}

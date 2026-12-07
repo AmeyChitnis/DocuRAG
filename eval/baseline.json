@@ -1,0 +1,3422 @@
+{
+  "keyword": {
+    "summary": {
+      "hit@4": 0.52,
+      "mrr": 0.493,
+      "precision@4": 0.197,
+      "ndcg@4": 0.251,
+      "answer_contains": 0.24,
+      "false_refusal_rate": 0.56,
+      "correct_refusal_rate": 1
+    },
+    "by_kind": {
+      "factual": 0.818,
+      "german": 0.0,
+      "paraphrase": 0.158
+    },
+    "rows": [
+      {
+        "id": "q1",
+        "kind": "factual",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/appetite.html#whetting-your-appetite"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q2",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/interpreter.html#invoking-the-interpreter",
+          "https://docs.python.org/3.14/tutorial/modules.html#executing-modules-as-scripts",
+          "https://docs.python.org/3.14/tutorial/interpreter.html#argument-passing",
+          "https://docs.python.org/3.14/tutorial/stdlib.html#command-line-arguments"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.5,
+        "ndcg": 0.5855700749881525,
+        "contains": 1.0
+      },
+      {
+        "id": "q3",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/interpreter.html#argument-passing",
+          "https://docs.python.org/3.14/tutorial/modules.html#executing-modules-as-scripts",
+          "https://docs.python.org/3.14/tutorial/modules.html#the-dir-function",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q4",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/interpreter.html#source-code-encoding",
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#reading-and-writing-files",
+          "https://docs.python.org/3.14/tutorial/venv.html#creating-virtual-environments",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#intermezzo-coding-style"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q5",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/introduction.html#numbers"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q6",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/errors.html#defining-clean-up-actions",
+          "https://docs.python.org/3.14/tutorial/introduction.html#numbers",
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#reading-and-writing-files",
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#fancier-output-formatting"
+        ],
+        "hit": 1.0,
+        "rr": 0.5,
+        "precision": 0.25,
+        "ndcg": 0.24630238874073,
+        "contains": 1.0
+      },
+      {
+        "id": "q7",
+        "kind": "factual",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q8",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/introduction.html#text",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#function-examples",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions",
+          "https://docs.python.org/3.14/tutorial/introduction.html#numbers"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.5,
+        "ndcg": 0.5585075862632192,
+        "contains": 0.0
+      },
+      {
+        "id": "q9",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#the-range-function",
+          "https://docs.python.org/3.14/tutorial/datastructures.html#list-comprehensions",
+          "https://docs.python.org/3.14/tutorial/datastructures.html#nested-list-comprehensions",
+          "https://docs.python.org/3.14/tutorial/classes.html#generator-expressions"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q10",
+        "kind": "factual",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q11",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#else-clauses-on-loops",
+          "https://docs.python.org/3.14/tutorial/errors.html#defining-clean-up-actions",
+          "https://docs.python.org/3.14/tutorial/#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/index.html#the-python-tutorial"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q12",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#match-statements",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#if-statements"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.5,
+        "ndcg": 0.6366824387328317,
+        "contains": 0.0
+      },
+      {
+        "id": "q13",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/errors.html#defining-clean-up-actions",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#else-clauses-on-loops",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#function-annotations"
+        ],
+        "hit": 1.0,
+        "rr": 0.5,
+        "precision": 0.75,
+        "ndcg": 0.6096199500078984,
+        "contains": 0.0
+      },
+      {
+        "id": "q14",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#keyword-arguments"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q15",
+        "kind": "factual",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#function-annotations"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q16",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#lambda-expressions"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q17",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/datastructures.html#more-on-lists"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q18",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/datastructures.html#more-on-lists",
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#methods-of-file-objects",
+          "https://docs.python.org/3.14/tutorial/introduction.html#lists",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q19",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/datastructures.html#sets",
+          "https://docs.python.org/3.14/tutorial/datastructures.html#dictionaries",
+          "https://docs.python.org/3.14/tutorial/datastructures.html#looping-techniques",
+          "https://docs.python.org/3.14/tutorial/classes.html#class-and-instance-variables"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.75,
+        "ndcg": 0.8318724637288826,
+        "contains": 1.0
+      },
+      {
+        "id": "q20",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/modules.html#packages",
+          "https://docs.python.org/3.14/tutorial/datastructures.html#sets",
+          "https://docs.python.org/3.14/tutorial/appetite.html#whetting-your-appetite",
+          "https://docs.python.org/3.14/tutorial/modules.html#standard-modules"
+        ],
+        "hit": 1.0,
+        "rr": 0.5,
+        "precision": 0.25,
+        "ndcg": 0.24630238874073,
+        "contains": 1.0
+      },
+      {
+        "id": "q21",
+        "kind": "factual",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q22",
+        "kind": "factual",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q23",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/modules.html#more-on-modules",
+          "https://docs.python.org/3.14/tutorial/modules.html#executing-modules-as-scripts",
+          "https://docs.python.org/3.14/tutorial/interpreter.html#argument-passing",
+          "https://docs.python.org/3.14/tutorial/modules.html#modules"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.75,
+        "ndcg": 0.8048099750039491,
+        "contains": 0.0
+      },
+      {
+        "id": "q24",
+        "kind": "factual",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/modules.html#the-module-search-path",
+          "https://docs.python.org/3.14/tutorial/modules.html#packages",
+          "https://docs.python.org/3.14/tutorial/classes.html#python-scopes-and-namespaces",
+          "https://docs.python.org/3.14/tutorial/modules.html#modules"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.75,
+        "ndcg": 0.8048099750039491,
+        "contains": 0.0
+      },
+      {
+        "id": "q25",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/modules.html#compiled-python-files",
+          "https://docs.python.org/3.14/tutorial/modules.html#the-module-search-path",
+          "https://docs.python.org/3.14/tutorial/venv.html#creating-virtual-environments",
+          "https://docs.python.org/3.14/tutorial/modules.html#the-dir-function"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.75,
+        "ndcg": 0.8048099750039491,
+        "contains": 1.0
+      },
+      {
+        "id": "q26",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/modules.html#more-on-modules"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q27",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations",
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#formatted-string-literals",
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#fancier-output-formatting"
+        ],
+        "hit": 1.0,
+        "rr": 0.5,
+        "precision": 0.5,
+        "ndcg": 0.44149241373678083,
+        "contains": 0.0
+      },
+      {
+        "id": "q28",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#reading-and-writing-files"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q29",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#saving-structured-data-with-json",
+          "https://docs.python.org/3.14/tutorial/classes.html#iterators",
+          "https://docs.python.org/3.14/tutorial/#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/index.html#the-python-tutorial"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q30",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#methods-of-file-objects"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q31",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/errors.html#handling-exceptions",
+          "https://docs.python.org/3.14/tutorial/errors.html#defining-clean-up-actions",
+          "https://docs.python.org/3.14/tutorial/errors.html#exceptions"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.75,
+        "ndcg": 0.8318724637288826,
+        "contains": 0.0
+      },
+      {
+        "id": "q32",
+        "kind": "factual",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/index.html#the-python-tutorial"
+        ],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q33",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/errors.html#raising-and-handling-multiple-unrelated-exceptions"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q34",
+        "kind": "factual",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q35",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/classes.html#class-objects",
+          "https://docs.python.org/3.14/tutorial/classes.html#generators",
+          "https://docs.python.org/3.14/tutorial/classes.html#classes"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.75,
+        "ndcg": 0.8318724637288826,
+        "contains": 1.0
+      },
+      {
+        "id": "q36",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/classes.html#iterators"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q37",
+        "kind": "factual",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/index.html#the-python-tutorial"
+        ],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q38",
+        "kind": "factual",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q39",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/stdlib2.html#templating"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q40",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/stdlib2.html#tools-for-working-with-lists"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q41",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/venv.html#managing-packages-with-pip"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q42",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/venv.html#creating-virtual-environments",
+          "https://docs.python.org/3.14/tutorial/#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/index.html#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/venv.html#managing-packages-with-pip"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.5,
+        "ndcg": 0.5585075862632192,
+        "contains": 1.0
+      },
+      {
+        "id": "q43",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations",
+          "https://docs.python.org/3.14/tutorial/floatingpoint.html#representation-error"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.5,
+        "ndcg": 0.6366824387328317,
+        "contains": 1.0
+      },
+      {
+        "id": "q44",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/appendix.html#the-interactive-startup-file",
+          "https://docs.python.org/3.14/tutorial/interpreter.html#invoking-the-interpreter",
+          "https://docs.python.org/3.14/tutorial/interactive.html#tab-completion-and-history-editing",
+          "https://docs.python.org/3.14/tutorial/venv.html#creating-virtual-environments"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q45",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q46",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q47",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q48",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q49",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q50",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#unpacking-argument-lists"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q51",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q52",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q53",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q54",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q55",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q56",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q57",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q58",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#reading-and-writing-files"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q59",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q60",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q61",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/classes.html#generators"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q62",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q63",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q64",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q65",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q66",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q67",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q68",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q69",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q70",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q71",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q72",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q73",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q74",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q75",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q76",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q77",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q78",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q79",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q80",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q81",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q82",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q83",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q84",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q85",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q86",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/venv.html#managing-packages-with-pip"
+        ]
+      },
+      {
+        "id": "q87",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q88",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q89",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q90",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q91",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q92",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q93",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q94",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q95",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q96",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q97",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q98",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/venv.html#creating-virtual-environments"
+        ]
+      },
+      {
+        "id": "q99",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q100",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      }
+    ]
+  },
+  "vector": {
+    "summary": {
+      "hit@4": 0.507,
+      "mrr": 0.487,
+      "precision@4": 0.19,
+      "ndcg@4": 0.244,
+      "answer_contains": 0.24,
+      "false_refusal_rate": 0.56,
+      "correct_refusal_rate": 1
+    },
+    "by_kind": {
+      "factual": 0.795,
+      "german": 0.0,
+      "paraphrase": 0.158
+    },
+    "rows": [
+      {
+        "id": "q1",
+        "kind": "factual",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/appetite.html#whetting-your-appetite"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q2",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/interpreter.html#invoking-the-interpreter",
+          "https://docs.python.org/3.14/tutorial/modules.html#executing-modules-as-scripts",
+          "https://docs.python.org/3.14/tutorial/interpreter.html#argument-passing",
+          "https://docs.python.org/3.14/tutorial/stdlib.html#command-line-arguments"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.5,
+        "ndcg": 0.5855700749881525,
+        "contains": 1.0
+      },
+      {
+        "id": "q3",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/interpreter.html#argument-passing",
+          "https://docs.python.org/3.14/tutorial/modules.html#executing-modules-as-scripts",
+          "https://docs.python.org/3.14/tutorial/modules.html#the-dir-function",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q4",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/interpreter.html#source-code-encoding",
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#reading-and-writing-files",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#intermezzo-coding-style",
+          "https://docs.python.org/3.14/tutorial/venv.html#creating-virtual-environments"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q5",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/introduction.html#numbers"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q6",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions",
+          "https://docs.python.org/3.14/tutorial/errors.html#defining-clean-up-actions",
+          "https://docs.python.org/3.14/tutorial/modules.html#modules",
+          "https://docs.python.org/3.14/tutorial/datastructures.html#list-comprehensions"
+        ],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q7",
+        "kind": "factual",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q8",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/introduction.html#text",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#function-examples",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions",
+          "https://docs.python.org/3.14/tutorial/introduction.html#numbers"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.5,
+        "ndcg": 0.5585075862632192,
+        "contains": 0.0
+      },
+      {
+        "id": "q9",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#the-range-function",
+          "https://docs.python.org/3.14/tutorial/datastructures.html#list-comprehensions",
+          "https://docs.python.org/3.14/tutorial/datastructures.html#nested-list-comprehensions",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#break-and-continue-statements"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.5,
+        "ndcg": 0.5585075862632192,
+        "contains": 1.0
+      },
+      {
+        "id": "q10",
+        "kind": "factual",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q11",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#else-clauses-on-loops",
+          "https://docs.python.org/3.14/tutorial/errors.html#defining-clean-up-actions",
+          "https://docs.python.org/3.14/tutorial/#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/index.html#the-python-tutorial"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q12",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#match-statements",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#if-statements"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.5,
+        "ndcg": 0.6366824387328317,
+        "contains": 0.0
+      },
+      {
+        "id": "q13",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/errors.html#defining-clean-up-actions",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#else-clauses-on-loops",
+          "https://docs.python.org/3.14/tutorial/classes.html#generators"
+        ],
+        "hit": 1.0,
+        "rr": 0.5,
+        "precision": 0.5,
+        "ndcg": 0.44149241373678083,
+        "contains": 0.0
+      },
+      {
+        "id": "q14",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#keyword-arguments"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q15",
+        "kind": "factual",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#function-annotations"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q16",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#lambda-expressions"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q17",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/datastructures.html#more-on-lists"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q18",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/datastructures.html#more-on-lists",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions",
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#methods-of-file-objects",
+          "https://docs.python.org/3.14/tutorial/introduction.html#lists"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q19",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/datastructures.html#sets",
+          "https://docs.python.org/3.14/tutorial/datastructures.html#dictionaries",
+          "https://docs.python.org/3.14/tutorial/classes.html#class-and-instance-variables",
+          "https://docs.python.org/3.14/tutorial/datastructures.html#looping-techniques"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.75,
+        "ndcg": 0.8048099750039491,
+        "contains": 1.0
+      },
+      {
+        "id": "q20",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/modules.html#packages",
+          "https://docs.python.org/3.14/tutorial/datastructures.html#sets",
+          "https://docs.python.org/3.14/tutorial/modules.html#standard-modules",
+          "https://docs.python.org/3.14/tutorial/appetite.html#whetting-your-appetite"
+        ],
+        "hit": 1.0,
+        "rr": 0.5,
+        "precision": 0.25,
+        "ndcg": 0.24630238874073,
+        "contains": 1.0
+      },
+      {
+        "id": "q21",
+        "kind": "factual",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q22",
+        "kind": "factual",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q23",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/modules.html#executing-modules-as-scripts",
+          "https://docs.python.org/3.14/tutorial/modules.html#more-on-modules",
+          "https://docs.python.org/3.14/tutorial/interpreter.html#argument-passing",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.5,
+        "ndcg": 0.6366824387328317,
+        "contains": 1.0
+      },
+      {
+        "id": "q24",
+        "kind": "factual",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/modules.html#the-module-search-path",
+          "https://docs.python.org/3.14/tutorial/classes.html#python-scopes-and-namespaces",
+          "https://docs.python.org/3.14/tutorial/modules.html#modules",
+          "https://docs.python.org/3.14/tutorial/modules.html#packages"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.75,
+        "ndcg": 0.75369761125927,
+        "contains": 0.0
+      },
+      {
+        "id": "q25",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/modules.html#compiled-python-files",
+          "https://docs.python.org/3.14/tutorial/modules.html#the-module-search-path",
+          "https://docs.python.org/3.14/tutorial/venv.html#creating-virtual-environments",
+          "https://docs.python.org/3.14/tutorial/modules.html#the-dir-function"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.75,
+        "ndcg": 0.8048099750039491,
+        "contains": 1.0
+      },
+      {
+        "id": "q26",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/modules.html#more-on-modules"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q27",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations",
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#formatted-string-literals",
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#fancier-output-formatting"
+        ],
+        "hit": 1.0,
+        "rr": 0.5,
+        "precision": 0.5,
+        "ndcg": 0.44149241373678083,
+        "contains": 0.0
+      },
+      {
+        "id": "q28",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#reading-and-writing-files"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q29",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#saving-structured-data-with-json",
+          "https://docs.python.org/3.14/tutorial/#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/index.html#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/classes.html#iterators"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q30",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#methods-of-file-objects"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q31",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/errors.html#handling-exceptions",
+          "https://docs.python.org/3.14/tutorial/errors.html#defining-clean-up-actions",
+          "https://docs.python.org/3.14/tutorial/errors.html#exceptions"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.75,
+        "ndcg": 0.8318724637288826,
+        "contains": 0.0
+      },
+      {
+        "id": "q32",
+        "kind": "factual",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/index.html#the-python-tutorial"
+        ],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q33",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/errors.html#raising-and-handling-multiple-unrelated-exceptions"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q34",
+        "kind": "factual",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q35",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/classes.html#class-objects",
+          "https://docs.python.org/3.14/tutorial/classes.html#generators",
+          "https://docs.python.org/3.14/tutorial/classes.html#classes"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.75,
+        "ndcg": 0.8318724637288826,
+        "contains": 1.0
+      },
+      {
+        "id": "q36",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/classes.html#iterators"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q37",
+        "kind": "factual",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/index.html#the-python-tutorial"
+        ],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q38",
+        "kind": "factual",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q39",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/stdlib2.html#templating"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q40",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/stdlib2.html#tools-for-working-with-lists"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q41",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/venv.html#managing-packages-with-pip"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q42",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/venv.html#creating-virtual-environments",
+          "https://docs.python.org/3.14/tutorial/#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/index.html#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/venv.html#managing-packages-with-pip"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.5,
+        "ndcg": 0.5585075862632192,
+        "contains": 1.0
+      },
+      {
+        "id": "q43",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations",
+          "https://docs.python.org/3.14/tutorial/floatingpoint.html#representation-error"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.5,
+        "ndcg": 0.6366824387328317,
+        "contains": 1.0
+      },
+      {
+        "id": "q44",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/appendix.html#the-interactive-startup-file",
+          "https://docs.python.org/3.14/tutorial/interpreter.html#invoking-the-interpreter",
+          "https://docs.python.org/3.14/tutorial/interactive.html#tab-completion-and-history-editing",
+          "https://docs.python.org/3.14/tutorial/venv.html#creating-virtual-environments"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q45",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q46",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q47",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q48",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q49",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q50",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#unpacking-argument-lists"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q51",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q52",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q53",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q54",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q55",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q56",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q57",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q58",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#reading-and-writing-files"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q59",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q60",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q61",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/classes.html#generators"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q62",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q63",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q64",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q65",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q66",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q67",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q68",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q69",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q70",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q71",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q72",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q73",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q74",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q75",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q76",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q77",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q78",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q79",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q80",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q81",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q82",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q83",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q84",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q85",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q86",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/venv.html#managing-packages-with-pip"
+        ]
+      },
+      {
+        "id": "q87",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q88",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q89",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q90",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q91",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q92",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q93",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q94",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q95",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q96",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q97",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q98",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/venv.html#creating-virtual-environments"
+        ]
+      },
+      {
+        "id": "q99",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q100",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      }
+    ]
+  },
+  "hybrid": {
+    "summary": {
+      "hit@4": 0.52,
+      "mrr": 0.493,
+      "precision@4": 0.193,
+      "ndcg@4": 0.248,
+      "answer_contains": 0.24,
+      "false_refusal_rate": 0.56,
+      "correct_refusal_rate": 1
+    },
+    "by_kind": {
+      "factual": 0.818,
+      "german": 0.0,
+      "paraphrase": 0.158
+    },
+    "rows": [
+      {
+        "id": "q1",
+        "kind": "factual",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/appetite.html#whetting-your-appetite"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q2",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/interpreter.html#invoking-the-interpreter",
+          "https://docs.python.org/3.14/tutorial/modules.html#executing-modules-as-scripts",
+          "https://docs.python.org/3.14/tutorial/interpreter.html#argument-passing",
+          "https://docs.python.org/3.14/tutorial/stdlib.html#command-line-arguments"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.5,
+        "ndcg": 0.5855700749881525,
+        "contains": 1.0
+      },
+      {
+        "id": "q3",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/interpreter.html#argument-passing",
+          "https://docs.python.org/3.14/tutorial/modules.html#executing-modules-as-scripts",
+          "https://docs.python.org/3.14/tutorial/modules.html#the-dir-function",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q4",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/interpreter.html#source-code-encoding",
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#reading-and-writing-files",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#intermezzo-coding-style",
+          "https://docs.python.org/3.14/tutorial/venv.html#creating-virtual-environments"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q5",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/introduction.html#numbers"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q6",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/errors.html#defining-clean-up-actions",
+          "https://docs.python.org/3.14/tutorial/introduction.html#numbers",
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#reading-and-writing-files",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions"
+        ],
+        "hit": 1.0,
+        "rr": 0.5,
+        "precision": 0.25,
+        "ndcg": 0.24630238874073,
+        "contains": 1.0
+      },
+      {
+        "id": "q7",
+        "kind": "factual",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q8",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/introduction.html#text",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#function-examples",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions",
+          "https://docs.python.org/3.14/tutorial/introduction.html#numbers"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.5,
+        "ndcg": 0.5585075862632192,
+        "contains": 0.0
+      },
+      {
+        "id": "q9",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#the-range-function",
+          "https://docs.python.org/3.14/tutorial/datastructures.html#list-comprehensions",
+          "https://docs.python.org/3.14/tutorial/datastructures.html#nested-list-comprehensions",
+          "https://docs.python.org/3.14/tutorial/classes.html#generator-expressions"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q10",
+        "kind": "factual",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q11",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#else-clauses-on-loops",
+          "https://docs.python.org/3.14/tutorial/errors.html#defining-clean-up-actions",
+          "https://docs.python.org/3.14/tutorial/#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/index.html#the-python-tutorial"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q12",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#match-statements",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#if-statements"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.5,
+        "ndcg": 0.6366824387328317,
+        "contains": 0.0
+      },
+      {
+        "id": "q13",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/errors.html#defining-clean-up-actions",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#else-clauses-on-loops",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#function-annotations"
+        ],
+        "hit": 1.0,
+        "rr": 0.5,
+        "precision": 0.75,
+        "ndcg": 0.6096199500078984,
+        "contains": 0.0
+      },
+      {
+        "id": "q14",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#keyword-arguments"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q15",
+        "kind": "factual",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#function-annotations"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q16",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#lambda-expressions"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q17",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/datastructures.html#more-on-lists"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q18",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/datastructures.html#more-on-lists",
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#methods-of-file-objects",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions",
+          "https://docs.python.org/3.14/tutorial/introduction.html#lists"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q19",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/datastructures.html#sets",
+          "https://docs.python.org/3.14/tutorial/datastructures.html#dictionaries",
+          "https://docs.python.org/3.14/tutorial/datastructures.html#looping-techniques",
+          "https://docs.python.org/3.14/tutorial/classes.html#class-and-instance-variables"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.75,
+        "ndcg": 0.8318724637288826,
+        "contains": 1.0
+      },
+      {
+        "id": "q20",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/modules.html#packages",
+          "https://docs.python.org/3.14/tutorial/datastructures.html#sets",
+          "https://docs.python.org/3.14/tutorial/modules.html#standard-modules",
+          "https://docs.python.org/3.14/tutorial/appetite.html#whetting-your-appetite"
+        ],
+        "hit": 1.0,
+        "rr": 0.5,
+        "precision": 0.25,
+        "ndcg": 0.24630238874073,
+        "contains": 1.0
+      },
+      {
+        "id": "q21",
+        "kind": "factual",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q22",
+        "kind": "factual",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q23",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/modules.html#more-on-modules",
+          "https://docs.python.org/3.14/tutorial/modules.html#executing-modules-as-scripts",
+          "https://docs.python.org/3.14/tutorial/interpreter.html#argument-passing",
+          "https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.5,
+        "ndcg": 0.6366824387328317,
+        "contains": 0.0
+      },
+      {
+        "id": "q24",
+        "kind": "factual",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/modules.html#the-module-search-path",
+          "https://docs.python.org/3.14/tutorial/classes.html#python-scopes-and-namespaces",
+          "https://docs.python.org/3.14/tutorial/modules.html#packages",
+          "https://docs.python.org/3.14/tutorial/modules.html#modules"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.75,
+        "ndcg": 0.75369761125927,
+        "contains": 0.0
+      },
+      {
+        "id": "q25",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/modules.html#compiled-python-files",
+          "https://docs.python.org/3.14/tutorial/modules.html#the-module-search-path",
+          "https://docs.python.org/3.14/tutorial/venv.html#creating-virtual-environments",
+          "https://docs.python.org/3.14/tutorial/modules.html#the-dir-function"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.75,
+        "ndcg": 0.8048099750039491,
+        "contains": 1.0
+      },
+      {
+        "id": "q26",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/modules.html#more-on-modules"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q27",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations",
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#formatted-string-literals",
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#fancier-output-formatting"
+        ],
+        "hit": 1.0,
+        "rr": 0.5,
+        "precision": 0.5,
+        "ndcg": 0.44149241373678083,
+        "contains": 0.0
+      },
+      {
+        "id": "q28",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#reading-and-writing-files"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q29",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#saving-structured-data-with-json",
+          "https://docs.python.org/3.14/tutorial/#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/index.html#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/classes.html#iterators"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q30",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#methods-of-file-objects"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q31",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/errors.html#handling-exceptions",
+          "https://docs.python.org/3.14/tutorial/errors.html#defining-clean-up-actions",
+          "https://docs.python.org/3.14/tutorial/errors.html#exceptions"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.75,
+        "ndcg": 0.8318724637288826,
+        "contains": 0.0
+      },
+      {
+        "id": "q32",
+        "kind": "factual",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/index.html#the-python-tutorial"
+        ],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q33",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/errors.html#raising-and-handling-multiple-unrelated-exceptions"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q34",
+        "kind": "factual",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q35",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/classes.html#class-objects",
+          "https://docs.python.org/3.14/tutorial/classes.html#generators",
+          "https://docs.python.org/3.14/tutorial/classes.html#classes"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.75,
+        "ndcg": 0.8318724637288826,
+        "contains": 1.0
+      },
+      {
+        "id": "q36",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/classes.html#iterators"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q37",
+        "kind": "factual",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/index.html#the-python-tutorial"
+        ],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q38",
+        "kind": "factual",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q39",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/stdlib2.html#templating"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q40",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/stdlib2.html#tools-for-working-with-lists"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q41",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/venv.html#managing-packages-with-pip"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 1.0
+      },
+      {
+        "id": "q42",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/venv.html#creating-virtual-environments",
+          "https://docs.python.org/3.14/tutorial/#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/index.html#the-python-tutorial",
+          "https://docs.python.org/3.14/tutorial/venv.html#managing-packages-with-pip"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.5,
+        "ndcg": 0.5585075862632192,
+        "contains": 1.0
+      },
+      {
+        "id": "q43",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations",
+          "https://docs.python.org/3.14/tutorial/floatingpoint.html#representation-error"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.5,
+        "ndcg": 0.6366824387328317,
+        "contains": 1.0
+      },
+      {
+        "id": "q44",
+        "kind": "factual",
+        "refused": false,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/appendix.html#the-interactive-startup-file",
+          "https://docs.python.org/3.14/tutorial/interpreter.html#invoking-the-interpreter",
+          "https://docs.python.org/3.14/tutorial/interactive.html#tab-completion-and-history-editing",
+          "https://docs.python.org/3.14/tutorial/venv.html#creating-virtual-environments"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q45",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q46",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q47",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q48",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q49",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q50",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/controlflow.html#unpacking-argument-lists"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q51",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q52",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q53",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q54",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q55",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q56",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q57",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q58",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/inputoutput.html#reading-and-writing-files"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q59",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q60",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q61",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/classes.html#generators"
+        ],
+        "hit": 1.0,
+        "rr": 1.0,
+        "precision": 0.25,
+        "ndcg": 0.3903800499921017,
+        "contains": 0.0
+      },
+      {
+        "id": "q62",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q63",
+        "kind": "paraphrase",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q64",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q65",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q66",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q67",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q68",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q69",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q70",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q71",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q72",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q73",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q74",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q75",
+        "kind": "german",
+        "refused": true,
+        "urls": [],
+        "hit": 0.0,
+        "rr": 0.0,
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "contains": 0.0
+      },
+      {
+        "id": "q76",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q77",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q78",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q79",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q80",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q81",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q82",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q83",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q84",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q85",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q86",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/venv.html#managing-packages-with-pip"
+        ]
+      },
+      {
+        "id": "q87",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q88",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q89",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q90",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q91",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q92",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q93",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q94",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q95",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q96",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q97",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q98",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": [
+          "https://docs.python.org/3.14/tutorial/venv.html#creating-virtual-environments"
+        ]
+      },
+      {
+        "id": "q99",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      },
+      {
+        "id": "q100",
+        "kind": "unanswerable",
+        "refused": true,
+        "urls": []
+      }
+    ]
+  }
+}
